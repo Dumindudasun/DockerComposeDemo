@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/Dumindudasun/DockerComposeDemo.git'
+                git branch: 'main', url: 'https://github.com/Dumindudasun/DockerComposeDemo.git'
             }
         }
 
